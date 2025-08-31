@@ -240,3 +240,5 @@ yarl==1.20.1
     # via aiohttp
 zstandard==0.24.0
     # via langsmith
+langgraph==0.2.60
+    # via -r requirements.in
